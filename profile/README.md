@@ -4,7 +4,7 @@
 
 ## Welcome
 
-This organization holds General Assembly's **internal, client-specific enterprise programs**, used by GA staff, contracted curriculum developers, and instructors. All repositories are private.
+This organization holds General Assembly's **internal, client-specific enterprise programs**, used by GA staff, contracted curriculum developers, and instructors. Repositories are internal (private from the internet).
 
 <img src="images/divider.png" alt="" width="120">
 
